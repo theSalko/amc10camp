@@ -27,9 +27,9 @@
   });
 })();
 
-// Early bird includes November 30, 2026 in ET (EST, UTC-5).
+// Early bird includes December 1, 2026 in ET (EST, UTC-5).
 (function(){
-  var deadline = new Date('2026-12-01T00:00:00-05:00').getTime();
+  var deadline = new Date('2026-12-02T00:00:00-05:00').getTime();
   var countdowns = document.querySelectorAll('[data-countdown]');
   var timer;
 
