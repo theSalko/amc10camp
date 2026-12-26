@@ -1,11 +1,11 @@
 {
-  "range": "December 6–27, 2026",
+  "range": "January 10–31, 2027",
   "timezoneNote": "All times ET",
   "weeks": [
     {
       "id": "week-1",
       "label": "Week 1",
-      "dateNote": "Sunday, December 6, 2026",
+      "dateNote": "Sunday, January 10, 2027",
       "title": "Algebra → Number Theory",
       "sessions": [
         {
@@ -39,7 +39,7 @@
     {
       "id": "week-2",
       "label": "Week 2",
-      "dateNote": "Sunday, December 13, 2026",
+      "dateNote": "Sunday, January 17, 2027",
       "title": "Algebra → Combinatorics",
       "sessions": [
         {
@@ -75,7 +75,7 @@
     {
       "id": "week-3",
       "label": "Week 3",
-      "dateNote": "Sunday, December 20, 2026",
+      "dateNote": "Sunday, January 24, 2027",
       "title": "Algebra → Geometry",
       "sessions": [
         {
@@ -111,7 +111,7 @@
     {
       "id": "week-4",
       "label": "Week 4",
-      "dateNote": "Sunday, December 27, 2026",
+      "dateNote": "Sunday, January 31, 2027",
       "title": "Algebra → Test",
       "sessions": [
         {
@@ -133,7 +133,7 @@
           "trackLabel": "Test",
           "title": "Test and review",
           "when": "12:30–1:30 PM ET",
-          "description": "Apply December’s selected topics and review solution strategies.",
+          "description": "Apply January’s selected topics and review solution strategies.",
           "topics": [
             "A test drawing on the month’s lectures",
             "Review of approaches and common mistakes"

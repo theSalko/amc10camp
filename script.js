@@ -27,31 +27,41 @@
   });
 })();
 
-// Early bird includes December 1, 2026 in ET (EST, UTC-5).
+// Early bird includes January 2, 2027. Enrollment closes at the start of January 8 ET.
 (function(){
-  var deadline = new Date('2026-12-02T00:00:00-05:00').getTime();
+  var deadline = new Date('2027-01-03T00:00:00-05:00').getTime();
+  var enrollmentDeadline = new Date('2027-01-08T00:00:00-05:00').getTime();
   var countdowns = document.querySelectorAll('[data-countdown]');
+  var checkouts = document.querySelectorAll('[data-checkout]');
+  var enrollmentStatus = document.getElementById('enrollment-status');
+  var openStatus = enrollmentStatus && enrollmentStatus.textContent.trim();
+  var lastPhase;
   var timer;
 
   function pad(n){ return String(n).padStart(2, '0'); }
 
-  function expire(){
-    document.querySelectorAll('[data-cd-nums]').forEach(function(el){ el.hidden = true; });
+  function applyPhase(phase){
+    var early = phase === 'early';
+    var closed = phase === 'closed';
+    document.querySelectorAll('[data-cd-nums]').forEach(function(el){ el.hidden = !early; });
     document.querySelectorAll('[data-cd-label]').forEach(function(el){
-      el.textContent = 'Early bird pricing has ended';
+      el.textContent = early ? 'Early bird ends in' : 'Early bird pricing has ended';
     });
-    document.querySelectorAll('[data-regular]').forEach(function(el){
-      el.innerHTML = el.getAttribute('data-regular');
-    });
-    var missingStandardCheckout = false;
-    document.querySelectorAll('[data-regular-href]').forEach(function(el){
-      var href = (el.getAttribute('data-regular-href') || '').trim();
+    if(!early){
+      document.querySelectorAll('[data-regular]').forEach(function(el){
+        el.innerHTML = el.getAttribute('data-regular');
+      });
+    }
+
+    var missingCheckout = false;
+    checkouts.forEach(function(el){
+      var href = (el.getAttribute(early ? 'data-early-href' : 'data-regular-href') || '').trim();
       var validHref = false;
       try {
         var protocol = new URL(href).protocol;
         validHref = protocol === 'https:' || protocol === 'http:';
       } catch(error) {}
-      if(validHref){
+      if(!closed && validHref){
         el.setAttribute('href', href);
         el.removeAttribute('aria-disabled');
         el.removeAttribute('aria-describedby');
@@ -59,21 +69,52 @@
         el.removeAttribute('href');
         el.setAttribute('role', 'link');
         el.setAttribute('aria-disabled', 'true');
-        el.setAttribute('aria-describedby', 'checkout-status');
-        missingStandardCheckout = true;
+        el.setAttribute('aria-describedby', closed ? 'enrollment-status' : 'checkout-status');
+        if(!closed) missingCheckout = true;
       }
+      if(closed) el.textContent = 'Enrollment closed';
     });
+
     var checkoutStatus = document.getElementById('checkout-status');
-    if(checkoutStatus) checkoutStatus.hidden = !missingStandardCheckout;
+    if(checkoutStatus){
+      checkoutStatus.hidden = closed || !missingCheckout;
+      if(!closed){
+        checkoutStatus.textContent = early ? 'January early bird enrollment links are not available yet.' :
+          'January standard-price enrollment links are not available yet.';
+      }
+    }
+    if(enrollmentStatus){
+      enrollmentStatus.hidden = false;
+      enrollmentStatus.textContent = closed ?
+        'January enrollment is closed. Purchases closed on January 8 at 12:00 a.m. ET.' :
+        (openStatus || 'Enrollment closes January 8 at 12:00 a.m. ET.');
+    }
+    document.querySelectorAll('[data-enrollment-cta]').forEach(function(el){
+      if(closed) el.textContent = 'Enrollment closed';
+    });
+    document.querySelectorAll('[data-enrollment-copy]').forEach(function(el){
+      el.textContent = el.getAttribute(closed ? 'data-enrollment-closed' : 'data-enrollment-open') ||
+        (closed ? 'January enrollment is closed.' : 'January enrollment closes January 8 at 12:00 a.m. ET.');
+    });
+    document.querySelectorAll('[data-enrollment-description]').forEach(function(el){
+      var copy = el.getAttribute(closed ? 'data-enrollment-closed' : 'data-enrollment-open');
+      if(copy) el.setAttribute('content', copy);
+    });
   }
 
   function tick(){
-    var diff = deadline - Date.now();
-    if(diff <= 0){
-      expire();
+    var now = Date.now();
+    var phase = now >= enrollmentDeadline ? 'closed' : (now >= deadline ? 'standard' : 'early');
+    if(phase !== lastPhase){
+      applyPhase(phase);
+      lastPhase = phase;
+    }
+    if(phase === 'closed'){
       if(timer) clearInterval(timer);
       return false;
     }
+    if(phase !== 'early') return true;
+    var diff = deadline - now;
     var seconds = Math.floor(diff / 1000);
     var days = Math.floor(seconds / 86400); seconds -= days * 86400;
     var hours = Math.floor(seconds / 3600); seconds -= hours * 3600;
@@ -87,6 +128,27 @@
     });
     return true;
   }
+
+  // Check again at activation so a focused button cannot bypass a just-passed cutoff.
+  function guardCheckout(event){
+    tick();
+    if(this.getAttribute('aria-disabled') === 'true'){
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }
+  }
+  checkouts.forEach(function(el){
+    el.addEventListener('click', guardCheckout, true);
+    el.addEventListener('auxclick', guardCheckout, true);
+    el.addEventListener('keydown', function(event){
+      if(event.key === 'Enter' || event.key === ' ' || event.key === 'Spacebar'){
+        guardCheckout.call(this, event);
+      }
+    }, true);
+  });
+  document.addEventListener('visibilitychange', function(){
+    if(!document.hidden) tick();
+  });
 
   // Price and checkout changes must also work on pages without a countdown widget.
   if(tick()) timer = setInterval(tick, 1000);
@@ -142,7 +204,7 @@
       });
   }
 
-  fetch('schedule.json?v=december-2026-lectures')
+  fetch('schedule.json?v=january-2027')
     .then(function(response){
       if(!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
@@ -175,7 +237,7 @@
       panelEl.innerHTML = markups[0];
     })
     .catch(function(error){
-      // The full December schedule remains readable if the request fails.
-      console.warn('Using the on-page December schedule:', error);
+      // The full on-page schedule remains readable if the request fails.
+      console.warn('Using the on-page January schedule:', error);
     });
 })();
