@@ -204,7 +204,7 @@
       });
   }
 
-  fetch('schedule.json?v=january-2027-curriculum')
+  fetch('schedule.json?v=january-2027-lessons')
     .then(function(response){
       if(!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
