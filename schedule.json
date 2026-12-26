@@ -39,7 +39,7 @@
     {
       "id": "week-2",
       "label": "Jan 17",
-      "title": "GCD, LCM and statistics",
+      "title": "GCD, LCM and algebra",
       "dateNote": "Sunday, January 17, 2027",
       "sessions": [
         {
@@ -56,8 +56,8 @@
           ]
         },
         {
-          "track": "stats",
-          "trackLabel": "Statistics",
+          "track": "alg",
+          "trackLabel": "Algebra",
           "title": "Mean, median and reading graphs",
           "when": "12:30 – 1:30 p.m. ET",
           "description": "We’ll read a bar graph and use the mean and median to work out which values could be missing.",
@@ -132,7 +132,7 @@
           "description": "Students will take a timed test on all four January topics and then review the solutions together.",
           "topics": [
             "45 minutes for 15 original questions.",
-            "6 on number theory and 3 each on casework, statistics and geometry.",
+            "6 on number theory and 3 each on combinatorics, algebra and geometry.",
             "15 minutes to review solutions."
           ]
         }

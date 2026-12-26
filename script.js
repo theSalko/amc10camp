@@ -160,7 +160,7 @@
   var panelEl = document.getElementById('sched-panel');
   if(!tabsEl || !panelEl || !window.fetch) return;
 
-  var trackVar = { stats: '--stats', geo: '--geo', comb: '--comb', nt: '--nt', test: '--ink' };
+  var trackVar = { alg: '--stats', geo: '--geo', comb: '--comb', nt: '--nt', test: '--ink' };
 
   function esc(value){
     return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -204,7 +204,7 @@
       });
   }
 
-  fetch('schedule.json?v=january-2027-lessons')
+  fetch('schedule.json?v=january-2027-subjects')
     .then(function(response){
       if(!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
