@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="style.css?v=december-2026-lectures">
+<link rel="stylesheet" href="style.css?v=january-2027-enrollment">
 
 
 <script type="application/ld+json">
@@ -62,7 +62,7 @@
     <h1>The AMC 10 is out of 150.<br>This program is built around one number: <span>100</span>.</h1>
     <p class="hero__lede">
       That is seventeen questions out of twenty-five. Not all of them. Seventeen, plus
-      knowing which of the rest to leave alone. Now on a monthly basis, with two classes each Sunday.
+      knowing which of the rest to leave alone. We meet twice each Sunday on January 10, 17, 24, and 31.
     </p>
 
     <div class="meter meter__wrap" id="heroMeter">
@@ -81,7 +81,7 @@
 
     <div class="hero__cta">
       <a class="btn" href="#pricing" data-enrollment-cta>Join the Cohort</a>
-      <p class="hero__price num" data-regular="From <b>$120</b> per month">From <b>$80</b> per month</p>
+      <p class="hero__price num" data-regular="From <b>$120</b> for January">From <b>$80</b> for January</p>
     </div>
   </div>
 </section>
@@ -170,7 +170,7 @@
     <h2>Selected AMC 10 topics.</h2>
     <p class="lede" style="margin-bottom:44px">
       We cover a selection of topics within these areas.
-      See the January schedule below.
+      We’ll post the weekly topics in the <a href="#schedule">January schedule</a>.
     </p>
     <div class="grid grid--4">
       <div class="card track track--alg rise">
@@ -202,7 +202,7 @@
     <h2>The monthly program.</h2>
     <ul class="incl rise" style="margin-top:40px">
       <li><b class="num">8</b><span>Live sessions in January<em>Sundays, 11:00 a.m. to noon and 12:30 to 1:30 p.m. ET</em></span></li>
-      <li><b class="num">&middot;</b><span>Recordings of every class<em>Available through February 28, 2027, with all three options</em></span></li>
+      <li><b class="num">&middot;</b><span>Recordings of every class<em>Available through March 31, 2027, with all three options</em></span></li>
       <li><b class="num">30</b><span>Minutes of private support each week with Coach or Shef<em>Coach: one of our mentors. Shef: me, Zlatko-Salko. Scheduled separately from classes.</em></span></li>
     </ul>
     <p class="lede" style="margin-top:24px">Our instructors are available from 7 a.m. to 6 p.m. ET each week. Weekly Coach and Shef meetings are scheduled by agreement.</p>
@@ -262,162 +262,33 @@
   </div>
 </section>
 
-<!-- ================= SCHEDULE (data from schedule.json) ================= -->
-<section class="band band--soft" id="schedule">
+<!-- ================= SCHEDULE ================= -->
+<section class="band" id="schedule">
   <div class="wrap">
-    <p class="eyebrow">January 2027 &middot; all times ET</p>
+    <p class="eyebrow">January 2027 &middot; Eastern time</p>
     <h2>January schedule.</h2>
-    <p class="lede" style="margin-bottom:40px">Two classes each Sunday: 11:00 a.m. to noon and 12:30 to 1:30 p.m. ET. January's primary focus is Algebra; the second class rotates through the other areas, with a test in Week 4.</p>
+    <p class="lede">We meet twice each Sunday on January 10, 17, 24, and 31, 2027.</p>
     <div class="sched-tabs" id="sched-tabs" aria-label="Choose a week"></div>
-    <div id="sched-panel" class="rise">
-      <div class="sched-fallback-week">
-        <div class="sched-head">
-          <h3>Week 1: Algebra → Number Theory</h3>
-          <span class="sched-date num">Sunday, January 10, 2027</span>
-        </div>
-        <div class="sched-grid">
-          <div class="sched-card" style="--tc:var(--alg)">
-            <span class="sched-card__track">Session 1 · Algebra</span>
-            <h4>Quick algebraic manipulation</h4>
-            <p class="sched-card__when num">11:00 AM–12:00 PM ET</p>
-            <p class="sched-card__desc">Choose useful algebraic forms before expanding or solving.</p>
-            <ul class="sched-card__topics">
-              <li>Common factors and grouping</li>
-              <li>Difference of squares, perfect squares, and conjugate products</li>
-              <li>Simplifying rational expressions and checking denominators</li>
-              <li>Evaluating expressions from a known sum and product</li>
-            </ul>
-          </div>
-          <div class="sched-card" style="--tc:var(--nt)">
-            <span class="sched-card__track">Session 2 · Number Theory</span>
-            <h4>Divisors and perfect powers</h4>
-            <p class="sched-card__when num">12:30–1:30 PM ET</p>
-            <p class="sched-card__desc">Use prime exponents to count divisors and recognize perfect powers.</p>
-            <ul class="sched-card__topics">
-              <li>Prime factorization and exponent choices</li>
-              <li>Counting positive divisors and divisors with extra conditions</li>
-              <li>Recognizing square and cube divisors</li>
-              <li>Least multipliers and largest square divisors</li>
-            </ul>
-          </div>
-        </div>
+    <div id="sched-panel">
+      <div class="datepair">
+        <div><b>11:00 a.m. – noon ET</b><small>First class each Sunday</small></div>
+        <div><b>12:30 – 1:30 p.m. ET</b><small>Second class each Sunday</small></div>
       </div>
-      <div class="sched-fallback-week">
-        <div class="sched-head">
-          <h3>Week 2: Algebra → Combinatorics</h3>
-          <span class="sched-date num">Sunday, January 17, 2027</span>
-        </div>
-        <div class="sched-grid">
-          <div class="sched-card" style="--tc:var(--alg)">
-            <span class="sched-card__track">Session 1 · Algebra</span>
-            <h4>Polynomial division, factors, and remainders</h4>
-            <p class="sched-card__when num">11:00 AM–12:00 PM ET</p>
-            <p class="sched-card__desc">Use division, evaluations, and roots to simplify polynomial problems.</p>
-            <ul class="sched-card__topics">
-              <li>Polynomial division and the quotient–remainder identity</li>
-              <li>Remainders from evaluating a polynomial</li>
-              <li>Roots and the factor theorem</li>
-              <li>Simplifying quotients while keeping denominator restrictions</li>
-              <li>Finding coefficients from roots or remainders</li>
-            </ul>
-          </div>
-          <div class="sched-card" style="--tc:var(--comb)">
-            <span class="sched-card__track">Session 2 · Combinatorics</span>
-            <h4>Counting integer solutions with restrictions</h4>
-            <p class="sched-card__when num">12:30–1:30 PM ET</p>
-            <p class="sched-card__desc">Turn restrictions into nonnegative variables or short, complete cases.</p>
-            <ul class="sched-card__topics">
-              <li>Stars and bars for distributions of identical objects</li>
-              <li>Positive and nonnegative integer solutions</li>
-              <li>Lower bounds and substitutions</li>
-              <li>Weighted equations and parity restrictions</li>
-              <li>Short cases that count every solution exactly once</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="sched-fallback-week">
-        <div class="sched-head">
-          <h3>Week 3: Algebra → Geometry</h3>
-          <span class="sched-date num">Sunday, January 24, 2027</span>
-        </div>
-        <div class="sched-grid">
-          <div class="sched-card" style="--tc:var(--alg)">
-            <span class="sched-card__track">Session 1 · Algebra</span>
-            <h4>Completing the square and maximum/minimum</h4>
-            <p class="sched-card__when num">11:00 AM–12:00 PM ET</p>
-            <p class="sched-card__desc">Find bounds from squares and explain when they are attained.</p>
-            <ul class="sched-card__topics">
-              <li>Rewriting quadratics by completing the square</li>
-              <li>Maximum and minimum values and equality conditions</li>
-              <li>Maximum products with a fixed sum</li>
-              <li>Minimum sums of squares</li>
-              <li>Checking integer and interval restrictions</li>
-            </ul>
-          </div>
-          <div class="sched-card" style="--tc:var(--geo)">
-            <span class="sched-card__track">Session 2 · Geometry</span>
-            <h4>Tangency through radii and right triangles</h4>
-            <p class="sched-card__when num">12:30–1:30 PM ET</p>
-            <p class="sched-card__desc">Turn tangency into useful lengths by adding radii and joining centers.</p>
-            <ul class="sched-card__topics">
-              <li>Perpendicular radii at tangency points</li>
-              <li>Distances between centers of tangent circles</li>
-              <li>Equal tangent segments</li>
-              <li>Right triangles formed by joining centers</li>
-              <li>Common tangents and circles in rectangles or right triangles</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="sched-fallback-week">
-        <div class="sched-head">
-          <h3>Week 4: Algebra → Test</h3>
-          <span class="sched-date num">Sunday, January 31, 2027</span>
-        </div>
-        <div class="sched-grid">
-          <div class="sched-card" style="--tc:var(--alg)">
-            <span class="sched-card__track">Session 1 · Algebra</span>
-            <h4>Finding polynomials</h4>
-            <p class="sched-card__when num">11:00 AM–12:00 PM ET</p>
-            <p class="sched-card__desc">Reconstruct a polynomial or find a requested value from roots and evaluations.</p>
-            <ul class="sched-card__topics">
-              <li>Building a polynomial from its roots, degree, and leading coefficient</li>
-              <li>Determining the remaining scale from a known value</li>
-              <li>Root sums, products, and coefficient comparison</li>
-              <li>Using known values and turning equal outputs into roots</li>
-              <li>Checking degree and uniqueness</li>
-            </ul>
-          </div>
-          <div class="sched-card" style="--tc:var(--ink)">
-            <span class="sched-card__track">Session 2 · Test</span>
-            <h4>Test and review</h4>
-            <p class="sched-card__when num">12:30–1:30 PM ET</p>
-            <p class="sched-card__desc">Apply January’s selected topics and review solution strategies.</p>
-            <ul class="sched-card__topics">
-              <li>A test drawing on the month’s lectures</li>
-              <li>Review of approaches and common mistakes</li>
-            </ul>
-          </div>
-        </div>
-      </div>
+      <p class="lede"><strong>Weekly topics TBD.</strong> We’ll post the lesson schedule here once it’s ready.</p>
     </div>
   </div>
 </section>
-
-
 
 <!-- ================= PRICING ================= -->
 <section class="band band--soft" id="pricing">
   <div class="wrap">
     <div style="text-align:center;margin-bottom:20px">
       <p class="eyebrow">Enrollment</p>
-      <h2>Three ways to join.</h2>
+      <h2>Join the January cohort.</h2>
     </div>
-    <p class="lede" style="text-align:center;margin-inline:auto;margin-bottom:44px">20 students total across all three options. Coach and Shef are each limited to 5 of those places. All prices are in USD.</p>
+    <p class="lede" style="text-align:center;margin-inline:auto;margin-bottom:44px">20 students total across all three options. Coach and Shef are each limited to 5 of those places. Pay once for January in USD. There’s no automatic renewal.</p>
     <p id="enrollment-status" class="enrollment-note" style="margin-bottom:26px" role="status" aria-live="polite">Enrollment closes January 8, 2027, at 12:00 a.m. ET.</p>
-    <!-- TODO(Stripe): All plans share the 20-student cohort limit. Coach and Shef
-         each have a 5-student limit within that total. -->
+    <!-- Track enrollment across all six links for the 20-student total and 5-place Coach and Shef limits. -->
     <div class="pricing-grid rise">
       <div class="price" role="group" aria-label="Regular">
         <span class="price__badge" data-regular="Regular">Early Bird &middot; Regular</span>
@@ -430,13 +301,15 @@
             <div><b data-cd="s">&ndash;</b><small>sec</small></div>
           </div>
         </div>
-        <div class="price__big num" data-regular="$120 <small>/ month</small>">$80 <small>/ month</small></div>
+        <div class="price__big num" data-regular="$120 <small>for January</small>">$80 <small>for January</small></div>
         <p class="price__alt">Classes and access to recordings</p>
-        <!-- TODO(Stripe): Add January 2027 Regular checkout links before opening enrollment. -->
-        <a class="btn btn--wide" role="link" aria-disabled="true" aria-describedby="checkout-status" data-checkout data-early-href="" data-regular-href="" data-regular="Enroll &middot; $120">Enroll &middot; $80</a>
-        <div class="seats"><p class="seats__txt">20 students total across all options</p></div>
-        <ul><li>Two live classes each Sunday</li><li>All four weeks in January</li><li>Class recordings through February 28, 2027</li></ul>
-        <p class="price__next" data-regular="New January enrollments: $120 per month. Future rates, including early bird rates, may change with notice before payment.">Early bird through January 2 ET. New January enrollments after that: $120 per month. Future rates may change with notice before payment.</p>
+        <a class="btn btn--wide" role="link" aria-disabled="true" aria-describedby="checkout-status" data-checkout
+           data-early-href="https://buy.stripe.com/bJe6oG0uzc7h0LW1iZdAk0i"
+           data-regular-href="https://buy.stripe.com/7sYdR8dhl3ALdyI1iZdAk0l"
+           data-regular="Enroll &middot; $120">Enroll &middot; $80</a>
+        <div class="seats"><p class="seats__txt">20 places across all plans</p></div>
+        <ul><li>Two live classes each Sunday</li><li>January 10, 17, 24, and 31</li><li>Recordings through March 31, 2027</li></ul>
+        <p class="price__next" data-regular="January rate: $120. This payment covers all eight classes.">Early bird through January 2 ET. The price goes up to $120 on January 3.</p>
       </div>
 
       <div class="price" role="group" aria-label="Coach">
@@ -450,13 +323,15 @@
             <div><b data-cd="s">&ndash;</b><small>sec</small></div>
           </div>
         </div>
-        <div class="price__big num" data-regular="$250 <small>/ month</small>">$200 <small>/ month</small></div>
+        <div class="price__big num" data-regular="$250 <small>for January</small>">$200 <small>for January</small></div>
         <p class="price__alt">Everything in Regular, plus weekly mentorship</p>
-        <!-- TODO(Stripe): Add January 2027 Coach checkout links before opening enrollment. -->
-        <a class="btn btn--wide" role="link" aria-disabled="true" aria-describedby="checkout-status" data-checkout data-early-href="" data-regular-href="" data-regular="Enroll &middot; $250">Enroll &middot; $200</a>
+        <a class="btn btn--wide" role="link" aria-disabled="true" aria-describedby="checkout-status" data-checkout
+           data-early-href="https://buy.stripe.com/8x214m1yD6MX3Y89PvdAk0j"
+           data-regular-href="https://buy.stripe.com/6oU5kCdhldbl2U40eVdAk0m"
+           data-regular="Enroll &middot; $250">Enroll &middot; $200</a>
         <div class="seats"><p class="seats__txt">Up to 5 of the 20 students</p></div>
         <ul><li>Everything in Regular</li><li>A private 30-minute meeting each week with one of our mentors</li></ul>
-        <p class="price__next" data-regular="New January enrollments: $250 per month. Future rates, including early bird rates, may change with notice before payment.">Early bird through January 2 ET. New January enrollments after that: $250 per month. Future rates may change with notice before payment.</p>
+        <p class="price__next" data-regular="January rate: $250. This payment covers all eight classes.">Early bird through January 2 ET. The price goes up to $250 on January 3.</p>
       </div>
 
       <div class="price" role="group" aria-label="Shef">
@@ -470,16 +345,19 @@
             <div><b data-cd="s">&ndash;</b><small>sec</small></div>
           </div>
         </div>
-        <div class="price__big num" data-regular="$400 <small>/ month</small>">$300 <small>/ month</small></div>
-        <p class="price__alt">Everything in Regular, plus me one on one</p>
-        <!-- TODO(Stripe): Add January 2027 Shef checkout links before opening enrollment. -->
-        <a class="btn btn--wide" role="link" aria-disabled="true" aria-describedby="checkout-status" data-checkout data-early-href="" data-regular-href="" data-regular="Enroll &middot; $400">Enroll &middot; $300</a>
+        <div class="price__big num" data-regular="$400 <small>for January</small>">$300 <small>for January</small></div>
+        <p class="price__alt">Regular plus weekly sessions with Zlatko-Salko</p>
+        <a class="btn btn--wide" role="link" aria-disabled="true" aria-describedby="checkout-status" data-checkout
+           data-early-href="https://buy.stripe.com/bJeaEW2CH9Z97ak6DjdAk0k"
+           data-regular-href="https://buy.stripe.com/7sYeVcfptc7h7akgdTdAk0n"
+           data-regular="Enroll &middot; $400">Enroll &middot; $300</a>
         <div class="seats"><p class="seats__txt">Up to 5 of the 20 students</p></div>
         <ul><li>Everything in Regular</li><li>A private 30-minute meeting with me, Zlatko-Salko, each week</li></ul>
-        <p class="price__next" data-regular="New January enrollments: $400 per month. Future rates, including early bird rates, may change with notice before payment.">Early bird through January 2 ET. New January enrollments after that: $400 per month. Future rates may change with notice before payment.</p>
+        <p class="price__next" data-regular="January rate: $400. This payment covers all eight classes.">Early bird through January 2 ET. The price goes up to $400 on January 3.</p>
       </div>
     </div>
-    <p id="checkout-status" class="enrollment-note">January enrollment links are not available yet.</p>
+    <p id="checkout-status" class="enrollment-note" hidden></p>
+    <noscript><p class="enrollment-note">Enable JavaScript to see current prices and enroll, or email <a href="mailto:shefscholars@gmail.com">shefscholars@gmail.com</a> for help.</p></noscript>
     <div class="note rise">
       <h3>January enrollment</h3>
       <p><strong>Early bird monthly rates:</strong> $80 Regular, $200 Coach, or $300 Shef when you enroll by January 2, 2027, ET. Your rate carries forward for the same plan in future months offered, subject to future price changes. Any changes, including to early bird rates, will be communicated before you enroll and pay for the affected month. The price of a month you have already paid for will stay the same.</p>
@@ -523,7 +401,7 @@
     <details>
       <summary>What if my child can't attend every session live?</summary>
       <div>Every session is recorded and shared privately, and recordings stay available
-      through February 28, 2027. But recordings are a backup, not a plan. A student who watches
+      through March 31, 2027. But recordings are a backup, not a plan. A student who watches
       most of this instead of attending it will get much less out of it.</div>
     </details>
 
@@ -547,7 +425,7 @@
       <div>All sessions are recorded, and yes. This is taught as an interactive class, not a
       lecture broadcast, so students join with their camera on and will appear in the
       recordings. Recordings are shared only with enrolled families through a private link,
-      are never posted publicly or used in marketing, and stay available through February 28, 2027.
+      are never posted publicly or used in marketing, and stay available through March 31, 2027.
       If your child is ill or something comes up at home, email me and we will work around
       it for that session.</div>
     </details>
@@ -626,6 +504,6 @@
 <div><a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy</a></div>  </div>
 </footer>
 
-<script src="script.js?v=january-2027"></script>
+<script src="script.js?v=january-2027-enrollment"></script>
 </body>
 </html>

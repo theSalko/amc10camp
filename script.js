@@ -154,7 +154,7 @@
   if(tick()) timer = setInterval(tick, 1000);
 })();
 
-// Keep the static four-week schedule as a fallback; add week selectors after loading data.
+// Keep class times visible until the weekly topics are published.
 (function(){
   var tabsEl = document.getElementById('sched-tabs');
   var panelEl = document.getElementById('sched-panel');
@@ -204,12 +204,13 @@
       });
   }
 
-  fetch('schedule.json?v=january-2027')
+  fetch('schedule.json?v=january-2027-enrollment')
     .then(function(response){
       if(!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
     })
     .then(function(data){
+      if(data && data.status === 'TBD') return;
       if(!data || !Array.isArray(data.weeks) || !data.weeks.length || !data.weeks.every(validWeek)){
         throw new Error('Invalid schedule data');
       }
@@ -237,7 +238,7 @@
       panelEl.innerHTML = markups[0];
     })
     .catch(function(error){
-      // The full on-page schedule remains readable if the request fails.
+      // The dates and times remain readable if the request fails.
       console.warn('Using the on-page January schedule:', error);
     });
 })();
