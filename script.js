@@ -154,20 +154,20 @@
   if(tick()) timer = setInterval(tick, 1000);
 })();
 
-// Keep class times visible until the weekly topics are published.
+// Enhance the complete on-page curriculum with date selectors.
 (function(){
   var tabsEl = document.getElementById('sched-tabs');
   var panelEl = document.getElementById('sched-panel');
   if(!tabsEl || !panelEl || !window.fetch) return;
 
-  var trackVar = { alg: '--alg', geo: '--geo', comb: '--comb', nt: '--nt', test: '--ink' };
+  var trackVar = { stats: '--stats', geo: '--geo', comb: '--comb', nt: '--nt', test: '--ink' };
 
   function esc(value){
     return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;')
       .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
 
-  function weekMarkup(week){
+  function weekMarkup(week, weekIndex){
     var html = '<div class="sched-head"><h3>' + esc(week.title) + '</h3>' +
       '<span class="sched-date num">' + esc(week.dateNote) + '</span></div>';
     if(week.description) html += '<p class="sched-desc">' + esc(week.description) + '</p>';
@@ -175,7 +175,7 @@
     week.sessions.forEach(function(session, index){
       var color = 'var(' + (trackVar[session.track] || '--ink-3') + ')';
       html += '<div class="sched-card" style="--tc:' + color + '">' +
-        '<span class="sched-card__track">Session ' + (index + 1) +
+        '<span class="sched-card__track">Session ' + (weekIndex * 2 + index + 1) +
           (session.trackLabel ? ' · ' + esc(session.trackLabel) : '') + '</span>' +
         '<h4>' + esc(session.title) + '</h4>' +
         '<p class="sched-card__when num">' + esc(session.when) + '</p>';
@@ -204,14 +204,13 @@
       });
   }
 
-  fetch('schedule.json?v=january-2027-enrollment')
+  fetch('schedule.json?v=january-2027-curriculum')
     .then(function(response){
       if(!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
     })
     .then(function(data){
-      if(data && data.status === 'TBD') return;
-      if(!data || !Array.isArray(data.weeks) || !data.weeks.length || !data.weeks.every(validWeek)){
+      if(!data || !Array.isArray(data.weeks) || data.weeks.length !== 4 || !data.weeks.every(validWeek)){
         throw new Error('Invalid schedule data');
       }
       // Prepare everything before replacing the visible static fallback.
@@ -238,7 +237,7 @@
       panelEl.innerHTML = markups[0];
     })
     .catch(function(error){
-      // The dates and times remain readable if the request fails.
+      // All four weeks remain readable if the request fails.
       console.warn('Using the on-page January schedule:', error);
     });
 })();

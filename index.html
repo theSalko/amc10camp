@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="style.css?v=january-2027-enrollment">
+<link rel="stylesheet" href="style.css?v=january-2027-curriculum">
 
 
 <script type="application/ld+json">
@@ -167,27 +167,27 @@
 <section class="band" id="tracks">
   <div class="wrap">
     <p class="eyebrow">The structure</p>
-    <h2>Selected AMC 10 topics.</h2>
+    <h2>What we’ll study in January.</h2>
     <p class="lede" style="margin-bottom:44px">
-      We cover a selection of topics within these areas.
-      We’ll post the weekly topics in the <a href="#schedule">January schedule</a>.
+      Each Sunday starts with number theory. The month ends with a 15-question test
+      and solution review. <a href="#schedule">See all eight sessions</a>.
     </p>
     <div class="grid grid--4">
-      <div class="card track track--alg rise">
-        <span class="track__tag">Area 01</span>
-        <h3>Algebra</h3>
-      </div>
-      <div class="card track track--geo rise">
-        <span class="track__tag">Area 02</span>
-        <h3>Geometry</h3>
+      <div class="card track track--nt rise">
+        <span class="track__tag">Every Sunday</span>
+        <h3>Number Theory</h3>
       </div>
       <div class="card track track--comb rise">
-        <span class="track__tag">Area 03</span>
-        <h3>Combinatorics</h3>
+        <span class="track__tag">January 10</span>
+        <h3>Casework</h3>
       </div>
-      <div class="card track track--nt rise">
-        <span class="track__tag">Area 04</span>
-        <h3>Number Theory</h3>
+      <div class="card track track--stats rise">
+        <span class="track__tag">January 17</span>
+        <h3>Statistics</h3>
+      </div>
+      <div class="card track track--geo rise">
+        <span class="track__tag">January 24</span>
+        <h3>Geometry</h3>
       </div>
     </div>
   </div>
@@ -268,13 +268,128 @@
     <p class="eyebrow">January 2027 &middot; Eastern time</p>
     <h2>January schedule.</h2>
     <p class="lede">We meet twice each Sunday on January 10, 17, 24, and 31, 2027.</p>
-    <div class="sched-tabs" id="sched-tabs" aria-label="Choose a week"></div>
-    <div id="sched-panel">
-      <div class="datepair">
-        <div><b>11:00 a.m. – noon ET</b><small>First class each Sunday</small></div>
-        <div><b>12:30 – 1:30 p.m. ET</b><small>Second class each Sunday</small></div>
+    <div class="sched-tabs" id="sched-tabs" role="group" aria-label="Choose a Sunday"></div>
+    <div id="sched-panel" aria-live="polite">
+      <div class="sched-fallback-week">
+        <div class="sched-head">
+          <h3>Prime factorization and casework</h3>
+          <span class="sched-date num">Sunday, January 10, 2027</span>
+        </div>
+        <div class="sched-grid">
+          <div class="sched-card" style="--tc:var(--nt)">
+            <span class="sched-card__track">Session 1 · Number Theory</span>
+            <h4>Prime factorization of products and powers</h4>
+            <p class="sched-card__when num">11:00 a.m. – noon ET</p>
+            <ul class="sched-card__topics">
+              <li>Explain why prime factorization is unique.</li>
+              <li>Use prime exponents for products, quotients and powers.</li>
+              <li>Check whether a quotient is an integer.</li>
+              <li>Find missing factors in a given product.</li>
+            </ul>
+          </div>
+          <div class="sched-card" style="--tc:var(--comb)">
+            <span class="sched-card__track">Session 2 · Combinatorics</span>
+            <h4>Casework</h4>
+            <p class="sched-card__when num">12:30 – 1:30 p.m. ET</p>
+            <ul class="sched-card__topics">
+              <li>Split outcomes into disjoint cases by digit, value or property.</li>
+              <li>Use tables to catch missing or double-counted outcomes.</li>
+              <li>Multiply within cases and add across cases.</li>
+              <li>Account for zero, repeated digits and other exceptions.</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <p class="lede"><strong>Weekly topics TBD.</strong> We’ll post the lesson schedule here once it’s ready.</p>
+      <div class="sched-fallback-week">
+        <div class="sched-head">
+          <h3>GCD, LCM and statistics</h3>
+          <span class="sched-date num">Sunday, January 17, 2027</span>
+        </div>
+        <div class="sched-grid">
+          <div class="sched-card" style="--tc:var(--nt)">
+            <span class="sched-card__track">Session 3 · Number Theory</span>
+            <h4>GCD and LCM by prime factorization</h4>
+            <p class="sched-card__when num">11:00 a.m. – noon ET</p>
+            <ul class="sched-card__topics">
+              <li>Find common divisors and multiples using prime factors.</li>
+              <li>Take minimum exponents for GCD and maximums for LCM.</li>
+              <li>Derive gcd(a, b) · lcm(a, b) = ab.</li>
+              <li>Solve word problems and find missing integers using GCD and LCM.</li>
+            </ul>
+          </div>
+          <div class="sched-card" style="--tc:var(--stats)">
+            <span class="sched-card__track">Session 4 · Statistics</span>
+            <h4>Mean, median and reading graphs</h4>
+            <p class="sched-card__when num">12:30 – 1:30 p.m. ET</p>
+            <ul class="sched-card__topics">
+              <li>Read axes and scales to reconstruct data from bar graphs.</li>
+              <li>Use cumulative frequencies to find medians in odd and even samples.</li>
+              <li>Calculate the weighted mean and find missing values.</li>
+              <li>Predict how changing a value affects the mean and median.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="sched-fallback-week">
+        <div class="sched-head">
+          <h3>Coprime integers and triangle areas</h3>
+          <span class="sched-date num">Sunday, January 24, 2027</span>
+        </div>
+        <div class="sched-grid">
+          <div class="sched-card" style="--tc:var(--nt)">
+            <span class="sched-card__track">Session 5 · Number Theory</span>
+            <h4>Coprime integers and Euclid’s lemma</h4>
+            <p class="sched-card__when num">11:00 a.m. – noon ET</p>
+            <ul class="sched-card__topics">
+              <li>Compare coprime and pairwise coprime integers.</li>
+              <li>Prove Euclid’s lemma using prime factorization.</li>
+              <li>Explain why a ∣ bc and gcd(a, b) = 1 imply a ∣ c.</li>
+              <li>Solve problems by splitting prime powers among coprime factors.</li>
+            </ul>
+          </div>
+          <div class="sched-card" style="--tc:var(--geo)">
+            <span class="sched-card__track">Session 6 · Geometry</span>
+            <h4>Triangle areas, shared heights and area ratios</h4>
+            <p class="sched-card__when num">12:30 – 1:30 p.m. ET</p>
+            <ul class="sched-card__topics">
+              <li>Find the altitude for any base, even outside the triangle.</li>
+              <li>Calculate the same area using different bases.</li>
+              <li>Find area ratios for triangles sharing a base or height.</li>
+              <li>Use medians to split triangles into equal areas.</li>
+              <li>Find missing lengths from known areas.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="sched-fallback-week">
+        <div class="sched-head">
+          <h3>Factorials and the January test</h3>
+          <span class="sched-date num">Sunday, January 31, 2027</span>
+        </div>
+        <div class="sched-grid">
+          <div class="sched-card" style="--tc:var(--nt)">
+            <span class="sched-card__track">Session 7 · Number Theory</span>
+            <h4>Prime exponents in factorials and trailing zeros</h4>
+            <p class="sched-card__when num">11:00 a.m. – noon ET</p>
+            <ul class="sched-card__topics">
+              <li>Derive Legendre’s formula by counting multiples of p, p², p³, …</li>
+              <li>Factor n! and find the largest power of p dividing it.</li>
+              <li>Count factors of 2 and 5 to find trailing zeros.</li>
+              <li>Find trailing zeros in products and sums of factorials.</li>
+            </ul>
+          </div>
+          <div class="sched-card" style="--tc:var(--ink)">
+            <span class="sched-card__track">Session 8 · Assessment</span>
+            <h4>January test and review</h4>
+            <p class="sched-card__when num">12:30 – 1:30 p.m. ET</p>
+            <ul class="sched-card__topics">
+              <li>45 minutes for 15 original questions.</li>
+              <li>6 on number theory and 3 each on casework, statistics and geometry.</li>
+              <li>15 minutes to review solutions.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -504,6 +619,6 @@
 <div><a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy</a></div>  </div>
 </footer>
 
-<script src="script.js?v=january-2027-enrollment"></script>
+<script src="script.js?v=january-2027-curriculum"></script>
 </body>
 </html>

@@ -1,6 +1,134 @@
 {
   "range": "January 10–31, 2027",
   "timezoneNote": "All times ET",
-  "status": "TBD",
-  "weeks": []
+  "weeks": [
+    {
+      "id": "week-1",
+      "label": "Jan 10",
+      "title": "Prime factorization and casework",
+      "dateNote": "Sunday, January 10, 2027",
+      "sessions": [
+        {
+          "track": "nt",
+          "trackLabel": "Number Theory",
+          "title": "Prime factorization of products and powers",
+          "when": "11:00 a.m. – noon ET",
+          "topics": [
+            "Explain why prime factorization is unique.",
+            "Use prime exponents for products, quotients and powers.",
+            "Check whether a quotient is an integer.",
+            "Find missing factors in a given product."
+          ]
+        },
+        {
+          "track": "comb",
+          "trackLabel": "Combinatorics",
+          "title": "Casework",
+          "when": "12:30 – 1:30 p.m. ET",
+          "topics": [
+            "Split outcomes into disjoint cases by digit, value or property.",
+            "Use tables to catch missing or double-counted outcomes.",
+            "Multiply within cases and add across cases.",
+            "Account for zero, repeated digits and other exceptions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week-2",
+      "label": "Jan 17",
+      "title": "GCD, LCM and statistics",
+      "dateNote": "Sunday, January 17, 2027",
+      "sessions": [
+        {
+          "track": "nt",
+          "trackLabel": "Number Theory",
+          "title": "GCD and LCM by prime factorization",
+          "when": "11:00 a.m. – noon ET",
+          "topics": [
+            "Find common divisors and multiples using prime factors.",
+            "Take minimum exponents for GCD and maximums for LCM.",
+            "Derive gcd(a, b) · lcm(a, b) = ab.",
+            "Solve word problems and find missing integers using GCD and LCM."
+          ]
+        },
+        {
+          "track": "stats",
+          "trackLabel": "Statistics",
+          "title": "Mean, median and reading graphs",
+          "when": "12:30 – 1:30 p.m. ET",
+          "topics": [
+            "Read axes and scales to reconstruct data from bar graphs.",
+            "Use cumulative frequencies to find medians in odd and even samples.",
+            "Calculate the weighted mean and find missing values.",
+            "Predict how changing a value affects the mean and median."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week-3",
+      "label": "Jan 24",
+      "title": "Coprime integers and triangle areas",
+      "dateNote": "Sunday, January 24, 2027",
+      "sessions": [
+        {
+          "track": "nt",
+          "trackLabel": "Number Theory",
+          "title": "Coprime integers and Euclid’s lemma",
+          "when": "11:00 a.m. – noon ET",
+          "topics": [
+            "Compare coprime and pairwise coprime integers.",
+            "Prove Euclid’s lemma using prime factorization.",
+            "Explain why a ∣ bc and gcd(a, b) = 1 imply a ∣ c.",
+            "Solve problems by splitting prime powers among coprime factors."
+          ]
+        },
+        {
+          "track": "geo",
+          "trackLabel": "Geometry",
+          "title": "Triangle areas, shared heights and area ratios",
+          "when": "12:30 – 1:30 p.m. ET",
+          "topics": [
+            "Find the altitude for any base, even outside the triangle.",
+            "Calculate the same area using different bases.",
+            "Find area ratios for triangles sharing a base or height.",
+            "Use medians to split triangles into equal areas.",
+            "Find missing lengths from known areas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week-4",
+      "label": "Jan 31",
+      "title": "Factorials and the January test",
+      "dateNote": "Sunday, January 31, 2027",
+      "sessions": [
+        {
+          "track": "nt",
+          "trackLabel": "Number Theory",
+          "title": "Prime exponents in factorials and trailing zeros",
+          "when": "11:00 a.m. – noon ET",
+          "topics": [
+            "Derive Legendre’s formula by counting multiples of p, p², p³, …",
+            "Factor n! and find the largest power of p dividing it.",
+            "Count factors of 2 and 5 to find trailing zeros.",
+            "Find trailing zeros in products and sums of factorials."
+          ]
+        },
+        {
+          "track": "test",
+          "trackLabel": "Assessment",
+          "title": "January test and review",
+          "when": "12:30 – 1:30 p.m. ET",
+          "topics": [
+            "45 minutes for 15 original questions.",
+            "6 on number theory and 3 each on casework, statistics and geometry.",
+            "15 minutes to review solutions."
+          ]
+        }
+      ]
+    }
+  ]
 }

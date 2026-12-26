@@ -17,6 +17,7 @@
   --line:          #EFE2D6;
 
   /* Four tracks. TODO: match to the app's field colors if it assigns them. */
+  --stats: var(--orange);
   --alg:  #FF7A1A;
   --geo:  #2E86FF;
   --comb: #A855F7;
@@ -151,7 +152,7 @@ p{margin:0 0 1em}
 }
 .track__bar{height:8px;border-radius:var(--r-pill);background:var(--surface);margin-top:22px;overflow:hidden}
 .track__bar i{display:block;height:100%;background:var(--tc);width:var(--tw)}
-.track--alg{--tc:var(--alg)} .track--geo{--tc:var(--geo)}
+.track--stats{--tc:var(--stats)} .track--geo{--tc:var(--geo)}
 .track--comb{--tc:var(--comb)} .track--nt{--tc:var(--nt)}
 
 /* ---------- included list ---------- */
@@ -183,9 +184,12 @@ p{margin:0 0 1em}
 }
 
 /* ---------- schedule (loaded from schedule.json) ---------- */
-.sched-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.sched-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 32px}
+@media(max-width:440px){
+  .sched-tabs{display:grid;grid-template-columns:repeat(2,1fr)}
+}
 .sched-tab{
-  font:600 .85rem/1 var(--mono);padding:10px 16px;border-radius:var(--r-pill);
+  font:600 .85rem/1 var(--mono);padding:14px 16px;border-radius:var(--r-pill);
   border:1px solid var(--line);background:var(--paper);color:var(--ink-2);cursor:pointer
 }
 .sched-tab:hover{border-color:var(--ink-3)}
@@ -242,7 +246,7 @@ p{margin:0 0 1em}
 .sched-card__track{
   font:600 .7rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--tc)
 }
-.sched-card h4{font-family:var(--display);font-size:1.05rem;margin:10px 0 8px}
+.sched-card h4{font:700 1.25rem/1.25 var(--display);margin:10px 0 8px}
 .sched-card__when{font:500 .82rem/1 var(--mono);color:var(--ink-3);margin-bottom:10px}
 .sched-card__desc{color:var(--ink-2);font-size:.92rem;margin-bottom:0}
 .sched-card__topics{color:var(--ink-2);font-size:.92rem;margin:14px 0 0;padding-left:20px}
