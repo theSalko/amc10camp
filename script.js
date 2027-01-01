@@ -27,9 +27,9 @@
   });
 })();
 
-// Early bird includes January 2, 2027. Enrollment closes at the start of January 8 ET.
+// Early bird includes January 5, 2027. Enrollment closes at the start of January 8 ET.
 (function(){
-  var deadline = new Date('2027-01-03T00:00:00-05:00').getTime();
+  var deadline = new Date('2027-01-06T00:00:00-05:00').getTime();
   var enrollmentDeadline = new Date('2027-01-08T00:00:00-05:00').getTime();
   var countdowns = document.querySelectorAll('[data-countdown]');
   var checkouts = document.querySelectorAll('[data-checkout]');
